@@ -656,7 +656,7 @@
     }
 
     function updateModal() {
-      document.getElementById('modalImage').src = currentSlide + '.jpeg';
+      var galleryImg = document.querySelector('img[alt="Secreto ' + currentSlide + '"]');document.getElementById('modalImage').src = galleryImg ? galleryImg.src : (currentSlide + '.jpeg');
       document.getElementById('modalImage').alt = 'Secreto ' + currentSlide;
       document.getElementById('modalCounter').textContent = currentSlide + ' / ' + totalSlides;
     }
